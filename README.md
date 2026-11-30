@@ -89,4 +89,4 @@ This project is an academic assignment submission. Suggestions or improvements r
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE]([LICENSE](https://github.com/elsawy75-CS/Assignment-2_Basic-forks-and-C-Style-Development-/blob/main/_License.md)) file for details.
